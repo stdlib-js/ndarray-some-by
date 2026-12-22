@@ -85,6 +85,7 @@
     "@stdlib/ndarray-ctor": "^0.3.1",
     "@stdlib/ndarray-fill-by": "^0.1.1",
     "@stdlib/ndarray-from-scalar": "^0.3.1",
+    "@stdlib/ndarray-tensor0d-int8": "github:stdlib-js/ndarray-tensor0d-int8#main",
     "@stdlib/ndarray-to-array": "^0.2.2",
     "@stdlib/ndarray-zeros": "^0.3.1",
     "@stdlib/random-array-discrete-uniform": "^0.2.2",
